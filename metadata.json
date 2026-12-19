@@ -1,0 +1,6 @@
+{
+  "name": "Moho Studio",
+  "description": "2D vector drawing, skeletal bone rigging, and timeline animation studio built for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

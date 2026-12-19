@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b1d21"/>
+      <stop offset="100%" stop-color="#111317"/>
+    </linearGradient>
+    <linearGradient id="bone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5ce1e6"/>
+      <stop offset="100%" stop-color="#1aa6a6"/>
+    </linearGradient>
+    <linearGradient id="crest" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e84393"/>
+      <stop offset="100%" stop-color="#a243d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#2c313a" stroke-width="4" stroke-dasharray="14 10"/>
+  <!-- Stylized Bone & Vector Bezier -->
+  <path d="M128 360 C 165 180, 290 128, 392 178" fill="none" stroke="url(#crest)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M138 354 L236 226 L362 190" fill="none" stroke="url(#bone)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="138" cy="354" r="30" fill="#1b1d21" stroke="#5ce1e6" stroke-width="12"/>
+  <circle cx="236" cy="226" r="24" fill="#1b1d21" stroke="#5ce1e6" stroke-width="10"/>
+  <circle cx="362" cy="190" r="18" fill="#5ce1e6"/>
+  <!-- Vector control nodes -->
+  <rect x="118" y="346" width="20" height="20" rx="3" fill="#ffffff" stroke="#1aa6a6" stroke-width="4" transform="translate(260 -178)"/>
+  <rect x="280" y="128" width="20" height="20" rx="3" fill="#ffffff" stroke="#e84393" stroke-width="4"/>
+</svg>
